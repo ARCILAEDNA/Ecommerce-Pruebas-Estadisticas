@@ -3,8 +3,7 @@ Comparar experimento de landing pages A/B
 Validación de hipótesis de negocio con pruebas estadísticas
 ▶ Cómo abrir el notebook en Google Colab
 Haz clic en el siguiente botón:
-
-[![Open In Colab](https://colab.research.google.com/github/ARCILAEDNA/SPRINT-9-PROYECTO/blob/main/S9_Version_Student_Proyecto_Landing_Experiment.ipynb)]
+[![Open In Colab](https://google.com)](https://colab.research.google.com/github/ARCILAEDNA/SPRINT-9-PROYECTO/blob/main/S9_Version_Student_Proyecto_Landing_Experiment.ipynb)
 1.	Abre el archivo .ipynb en GitHub
 2.	Haz clic en Open in Colab
 
